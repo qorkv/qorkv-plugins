@@ -1,0 +1,10 @@
+{
+  "name": "@qorkv/pii-vault-masker",
+  "version": "1.0.0",
+  "description": "Zero-dependency KVKK/GDPR PII Masking & Reversible Tokenization Vault backed by QorKV AES-256-GCM Warm Disk",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "keywords": ["qorkv", "pii", "kvkk", "gdpr", "dlp", "tokenization", "ai-security"]
+}

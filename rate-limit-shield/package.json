@@ -1,0 +1,10 @@
+{
+  "name": "@qorkv/rate-limit-shield",
+  "version": "1.0.0",
+  "description": "Zero-dependency atomic Rate Limiter + Progressive Brute-Force Lockout plugin for QorKV (:9121 REST Pipeline)",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "keywords": ["qorkv", "rate-limit", "brute-force", "security", "ddos-protection"]
+}

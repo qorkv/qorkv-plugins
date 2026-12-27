@@ -1,27 +1,19 @@
-# QorKV Official Plugins (Apache-2.0 · Zero-Dependency · Zero-Core-Touch)
+# QorKV Official Plugins (Apache-2.0)
 
-Ready-to-use modular plugins for **QorKV v2.14+** communicating over `:9121` Serverless HTTP REST (`POST /api/v1/cmd`) without modifying QorKV core:
+Zero-dependency, composable TypeScript plugins built on top of QorKV's `:9121` Serverless REST/Pipeline API and native `QOR.*` / `HSETEX` commands — keeping the Rust core lean while letting teams compose only the pieces they need.
 
-| Package | Folder | QorKV Primitives | Use Case |
-|---|---|---|---|
-| `@qorkv/intent-router` | `intent-router/` | `QOR.SEMANTIC.*` | Sub-ms AI prompt classification, tool/agent routing & off-topic guardrails (0 LLM calls) |
-| `@qorkv/agent-playbooks` | `agent-playbooks/` | `QOR.MEM.ADD / RECALL / SUPERSEDE / FORGET` | Versioned FAQs, progressive agent skills & KVKK/GDPR hard erasure |
-| `@qorkv/ring-router` | `ring-router/` | `QOR.RING.ADD / REMOVE / ROUTE / NODES` | Consistent Hashing Ring + Weighted Rendezvous (HRW) + Rack/AZ-Aware shard routing |
+## Packages
 
-## Quick Usage
+| Package | Category | Purpose |
+| --- | --- | --- |
+| [`@qorkv/intent-router`](./intent-router) | AI Agent | Sub-millisecond semantic intent routing & off-topic guardrails (`QOR.SEMANTIC.*`) |
+| [`@qorkv/agent-playbooks`](./agent-playbooks) | AI Agent | Versioned approved agent skills & temporal superseding (`QOR.MEM.*`) |
+| [`@qorkv/ring-router`](./ring-router) | Routing | Consistent Hashing Ring + Weighted Rendezvous (HRW) + Rack/AZ awareness (`QOR.RING.*`) |
+| [`@qorkv/singleflight-swr`](./singleflight-swr) | Performance | Cache Stampede coalescing (`QOR.LOCK.ACQUIRE`) + Stale-While-Revalidate (SWR) |
+| [`@qorkv/rate-limit-shield`](./rate-limit-shield) | Security | 1-RTT atomic rate limiting (`/api/v1/pipeline`) + progressive brute-force lockout |
+| [`@qorkv/zero-trust-session`](./zero-trust-session) | Security | One-time replay Nonce guard, instant JWT revocation, and `HSETEX`/`HGETDEL` OTPs |
+| [`@qorkv/pii-vault-masker`](./pii-vault-masker) | Security | KVKK/GDPR PII redaction (email, phone, TCKN, IBAN, Luhn PAN) + AES-256-GCM vault |
 
-```ts
-import { QorIntentRouter } from "./intent-router/src/index.ts";
-import { QorAgentPlaybooks } from "./agent-playbooks/src/index.ts";
-import { QorRingRouter } from "./ring-router/src/index.ts";
+## License
 
-const cfg = {
-  restUrl: "http://127.0.0.1:9121",
-  tenant: "tenant_a",
-  token: process.env.QORKV_TOKEN!,
-};
-
-const ring = new QorRingRouter({ ...cfg, ringName: "cdn" });
-await ring.addNode("edge-eu-1", { weight: 2, zone: "eu-west-1a" });
-const targets = await ring.route("user:42", { replicas: 2, algo: "HRW", rackAware: true });
-```
+Apache-2.0 — 100% open source.

@@ -1,0 +1,10 @@
+{
+  "name": "@qorkv/zero-trust-session",
+  "version": "1.0.0",
+  "description": "Zero-dependency JWT Revocation, One-Time Replay Nonce Guard, and HSETEX Field-TTL OTP plugin for QorKV",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "keywords": ["qorkv", "zero-trust", "jwt-revocation", "replay-protection", "otp", "hsetex"]
+}
