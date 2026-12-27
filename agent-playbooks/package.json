@@ -1,0 +1,10 @@
+{
+  "name": "@qorkv/agent-playbooks",
+  "version": "1.0.0",
+  "description": "Zero-dependency Versioned Agent Playbooks, Validated FAQs & Progressive Skills plugin for QorKV (QOR.MEM.*)",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "keywords": ["qorkv", "agent-playbooks", "skills", "ai-memory", "mcp"]
+}

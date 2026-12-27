@@ -1,0 +1,10 @@
+{
+  "name": "@qorkv/intent-router",
+  "version": "1.0.0",
+  "description": "Zero-dependency sub-millisecond Semantic Intent Router plugin for QorKV (QOR.SEMANTIC.* + :9121 Serverless REST)",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "keywords": ["qorkv", "intent-router", "semantic-routing", "ai-agents", "guardrails"]
+}

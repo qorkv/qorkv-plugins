@@ -1,0 +1,10 @@
+{
+  "name": "@qorkv/ring-router",
+  "version": "1.0.0",
+  "description": "Zero-dependency Consistent Hashing Ring & Weighted Rendezvous (HRW) + Rack/AZ-Aware router plugin for QorKV (QOR.RING.*)",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "keywords": ["qorkv", "consistent-hashing", "rendezvous-hashing", "hrw", "sharding"]
+}
