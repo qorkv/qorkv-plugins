@@ -18,6 +18,8 @@ Zero-dependency, composable TypeScript plugins built on top of QorKV's `:9121` S
 | [`@qorkv/saga-orchestrator`](./saga-orchestrator) | Resilience | Multi-service Saga orchestrator with automatic reverse compensating transactions persisted in QorKV |
 | [`@qorkv/load-shedder`](./load-shedder) | Resilience | Priority-based Load Shedding (`CRITICAL/NORMAL/LOW`) & adaptive latency backpressure |
 | [`@qorkv/hedged-requests`](./hedged-requests) | Performance | Google "Tail at Scale" hedged reads across HRW replicas to crush p99 tail latency |
+| [`@qorkv/tag-invalidator`](./tag-invalidator) | Performance | O(1) generation-tag (Surrogate-Key) cache invalidation — purge 100K+ keys in 1 `INCR` |
+| [`@qorkv/write-behind-buffer`](./write-behind-buffer) | Performance | Write-Behind (Write-Back) coalescing buffer with durable QorKV WAL mirror & batch SQL flush |
 
 ## License
 

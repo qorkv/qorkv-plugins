@@ -1,0 +1,10 @@
+{
+  "name": "@qorkv/tag-invalidator",
+  "version": "1.0.0",
+  "description": "Zero-dependency O(1) Epoch/Generation Tag-Based Cache Invalidator (Surrogate Keys) for QorKV — invalidates 100K+ keys in 1 INCR with zero SCAN",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "keywords": ["qorkv", "cache-invalidation", "surrogate-keys", "tags", "caching", "performance"]
+}
