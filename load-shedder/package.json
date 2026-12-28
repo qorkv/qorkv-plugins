@@ -1,0 +1,10 @@
+{
+  "name": "@qorkv/load-shedder",
+  "version": "1.0.0",
+  "description": "Zero-dependency Priority-Based Load Shedding & Adaptive Concurrency Backpressure plugin for QorKV",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "keywords": ["qorkv", "load-shedding", "backpressure", "adaptive-concurrency", "high-availability"]
+}

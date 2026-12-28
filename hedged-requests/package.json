@@ -1,0 +1,10 @@
+{
+  "name": "@qorkv/hedged-requests",
+  "version": "1.0.0",
+  "description": "Zero-dependency Google 'Tail at Scale' Hedged Requests plugin to slash p99 tail latency across QorKV HRW replicas",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "keywords": ["qorkv", "hedged-requests", "tail-latency", "p99", "hrw", "performance"]
+}

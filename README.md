@@ -15,6 +15,9 @@ Zero-dependency, composable TypeScript plugins built on top of QorKV's `:9121` S
 | [`@qorkv/pii-vault-masker`](./pii-vault-masker) | Security | KVKK/GDPR PII redaction (email, phone, TCKN, IBAN, Luhn PAN) + AES-256-GCM vault |
 | [`@qorkv/circuit-guard`](./circuit-guard) | Resilience | Distributed 3-state Circuit Breaker (`Closed/Open/Half-Open`) + Bulkhead pool + Timeout + Jitter Retry |
 | [`@qorkv/idempotency-guard`](./idempotency-guard) | Reliability | Atomic `Idempotency-Key` lock (`IN_PROGRESS`) + exact cached response replay for payments & orders |
+| [`@qorkv/saga-orchestrator`](./saga-orchestrator) | Resilience | Multi-service Saga orchestrator with automatic reverse compensating transactions persisted in QorKV |
+| [`@qorkv/load-shedder`](./load-shedder) | Resilience | Priority-based Load Shedding (`CRITICAL/NORMAL/LOW`) & adaptive latency backpressure |
+| [`@qorkv/hedged-requests`](./hedged-requests) | Performance | Google "Tail at Scale" hedged reads across HRW replicas to crush p99 tail latency |
 
 ## License
 
