@@ -13,6 +13,8 @@ Zero-dependency, composable TypeScript plugins built on top of QorKV's `:9121` S
 | [`@qorkv/rate-limit-shield`](./rate-limit-shield) | Security | 1-RTT atomic rate limiting (`/api/v1/pipeline`) + progressive brute-force lockout |
 | [`@qorkv/zero-trust-session`](./zero-trust-session) | Security | One-time replay Nonce guard, instant JWT revocation, and `HSETEX`/`HGETDEL` OTPs |
 | [`@qorkv/pii-vault-masker`](./pii-vault-masker) | Security | KVKK/GDPR PII redaction (email, phone, TCKN, IBAN, Luhn PAN) + AES-256-GCM vault |
+| [`@qorkv/circuit-guard`](./circuit-guard) | Resilience | Distributed 3-state Circuit Breaker (`Closed/Open/Half-Open`) + Bulkhead pool + Timeout + Jitter Retry |
+| [`@qorkv/idempotency-guard`](./idempotency-guard) | Reliability | Atomic `Idempotency-Key` lock (`IN_PROGRESS`) + exact cached response replay for payments & orders |
 
 ## License
 

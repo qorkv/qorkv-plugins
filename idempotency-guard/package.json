@@ -1,0 +1,10 @@
+{
+  "name": "@qorkv/idempotency-guard",
+  "version": "1.0.0",
+  "description": "Zero-dependency HTTP Idempotency-Key Guard (atomic IN_PROGRESS lock + exact response replay) for payments, orders, and webhooks backed by QorKV",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "keywords": ["qorkv", "idempotency", "payments", "checkout", "distributed-lock", "reliability"]
+}
